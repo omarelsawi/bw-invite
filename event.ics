@@ -1,15 +1,37 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Calendar Redirect//EN
+PRODID:-//Katb Kitab Omar and Farah//AR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+X-APPLE-CALENDAR-COLOR:#A79B8E
 BEGIN:VEVENT
-UID:team-meetup-20261215@example.com
-DTSTAMP:20261201T000000Z
-DTSTART:20261215T160000Z
-DTEND:20261215T170000Z
-SUMMARY:Team Meetup
-DESCRIPTION:Looking forward to seeing you!
-LOCATION:Cairo\, Egypt
+UID:katb-kitab-omar-farah-20261218@invite
+DTSTAMP:20261202T000000Z
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+SUMMARY:كتب كتاب عمر وفرح
+DESCRIPTION:🤍تكتمل فرحتنا بحضوركم🤍\nعقد قران
+  عمر الصاوي و فرح النجار\n\n⏰يوم ١٨ ديسمبر
+  الساعة ٦:٣٠ مساءً باذن الله في مسجد حسن ا
+ لشربتلي بالتجمع \n\n\n وبكل الحب نستأذنكم 
+ ♥️ \n\n📌 يمنع تماماً  تصوير العروس وداخل 
+ قاعة النساء بالكاميرات الخاصة او بالموب
+ ايلات لحرصنا على خصوصية العروس وضيوفنا م
+ ن المنتقبات\n\n\n📍 *لوكيشن المسجد \n\nhttps://map
+ s.app.goo.gl/YZ1kLbvhnPQRM2Xg8?g_st=ac\n\n\n💎 قاعة النور  لل
+ رجال \n💎 قاعة بدر للنساء
+LOCATION:مسجد حسن الشربتلي
+URL:https://maps.app.goo.gl/YZ1kLbvhnPQRM2Xg8?g_st=ac
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:كتب كتاب عمر وفرح
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:كتب كتاب عمر وفرح
+TRIGGER:-P1D
+END:VALARM
 END:VEVENT
 END:VCALENDAR
